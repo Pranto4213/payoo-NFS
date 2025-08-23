@@ -21,9 +21,9 @@
         
    <div class="stats shadow">
   
-  <div class="stat">  
-    <div id="p-amount" class="stat-value">9400</div>
-    <div class="stat-desc">Available Balance</div>
+  <div class="stat flex items-center"> <div> <i class="fa-solid fa-coins  text-yellow-400  text-4xl"></i></div>
+   <div> <div id="p-amount" class="stat-value"></i>9400</div>
+    <div class="stat-desc">Available Balance</div></div>
   </div>
   
 </div>
@@ -31,11 +31,11 @@
 
 
         <div class="flex justify-between">
-            <button class="btn btn-lg">Add Money</button>
-            <button class="btn btn-lg"></i>CAsh Out</button>
+            <button id="btn-add-money" class="btn btn-lg">Add Money</button>
+            <button id="btn-cash-out" class="btn btn-lg"> CAsh Out</button>
         </div>
      <div class="divider"></div>
-    
+   <div id="add-money" class="hidden">
   <form class="card-body">
         <div class="form-control">
           <label class="label">
@@ -50,11 +50,32 @@
           <input  id="pin" type="password" placeholder="OTP" class="input input-bordered" required />
         </div>
         <div class="form-control mt-6">
-          <button id="add-btn" class="btn btn-primary">Add/Out</button>
+          <button id="add-btn" class="btn btn-primary">Add money</button>
+        </div>
+    </form>
+
+     </div>
+<!-- cash out -->
+<div id="cash-out" class="hidden">
+  <form class="card-body">
+        <div class="form-control">
+          <label class="label">
+            <span class="label-text">Amount</span>
+          </label>
+          <input id="aco-num" type="text" placeholder="Enter amount" class="input input-bordered" required />
+        </div>
+        <div class="form-control">
+          <label class="label">
+            <span class="label-text">PIN/OTP</span>
+          </label>
+          <input  id="otp" type="password" placeholder="OTP" class="input input-bordered" required />
+        </div>
+        <div class="form-control mt-6">
+          <button id="cash-btn" class="btn btn-primary">Cash Out</button>
         </div>
       </form>
 
-
+</div>
     
     </div>
   </div>
@@ -63,6 +84,8 @@
 </main>
 
 <script src="home.js"></script>
+<script src="cash-Out.js"></script>
+<script src="futurs.js"></script>
 </body>
 </html>
 
